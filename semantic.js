@@ -134,4 +134,5 @@
     return { checks, errors, type, types, origin, identifiers: ids, mode: strict ? 'strict' : 'inferred' };
   }
   return { analyze, parseDeclarations, show };
-});
+}
+  );
